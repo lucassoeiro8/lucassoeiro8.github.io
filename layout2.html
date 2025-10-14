@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Curso de Violino com Professor do Violino</title>
+  <style>
+    :root {
+      --bg: #1f1f1f;
+      --text: #f0f0f0;
+      --card-bg: #2a2a2a;
+      --accent: #ffd369;
+      --accent-dark: #e6b800;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      background: url('https://source.unsplash.com/1600x600/?violin') center/cover no-repeat;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 40px;
+    }
+
+    .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .benefit {
+      background: var(--card-bg);
+      color: var(--text);
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 250px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .benefit:hover {
+      transform: translateY(-5px);
+      background: #333;
+    }
+
+    .about {
+      background: var(--card-bg);
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      line-height: 1.6;
+    }
+
+    .about ul {
+      padding-left: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.02);
+    }
+
+    .contact form {
+      background: var(--card-bg);
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      display: grid;
+      gap: 15px;
+    }
+
+    input, select, textarea {
+      padding: 12px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      background: #444;
+      color: var(--text);
+    }
+
+    button {
+      background: var(--accent);
+      color: #1f1f1f;
+      padding: 15px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: var(--accent-dark);
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>Curso de Violino com Professor do Violino</h1>
+    <p>Aprenda violino de forma prática, rápida e com acompanhamento profissional</p>
+  </header>
+
+  <!-- Benefícios -->
+  <section>
+    <h2>Por que aprender conosco?</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <h3>🎻 Método Rápido</h3>
+        <p>Aprenda desde os primeiros passos até peças completas em pouco tempo.</p>
+      </div>
+      <div class="benefit">
+        <h3>📅 Horários Flexíveis</h3>
+        <p>Aulas online ou presenciais adaptadas à sua rotina.</p>
+      </div>
+      <div class="benefit">
+        <h3>📚 Material Incluso</h3>
+        <p>Vídeos, apostilas, partituras e suporte entre as aulas.</p>
+      </div>
+      <div class="benefit">
+        <h3>👨‍🏫 Professor com Experiência</h3>
+        <p>Professor do Violino é violinista profissional com mais de 10 anos de carreira.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section>
+    <h2>Sobre o Curso</h2>
+    <div class="about">
+      <p>Nosso curso é pensado para quem nunca tocou violino, mas também atende quem já tem alguma experiência e quer se aperfeiçoar. O conteúdo inclui:</p>
+      <ul>
+        <li>✔️ Postura correta e afinação</li>
+        <li>✔️ Leitura de partituras</li>
+        <li>✔️ Técnicas de arco e mão esquerda</li>
+        <li>✔️ Estudo de repertório clássico e popular</li>
+        <li>✔️ Suporte via WhatsApp durante a semana</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Galeria de Fotos -->
+  <section>
+    <h2>Galeria de Fotos</h2>
+    <div class="gallery">
+      <img src="https://centrosuzukipoa.com.br/wp-content/uploads/elementor/thumbs/10-passos-do-pequeno-violinista-numcyygh04mcafa1kmmer556rc27b6k6irrfmppgyw.jpg" alt="Aula de violino 1">
+      <img src="https://i.ytimg.com/vi/1VUfmf5_Eik/maxresdefault.jpg" alt="Aula de violino 2">
+      <img src="https://www.guialaranjeiras.com.br/files/guia/52/aula-de-violino68-banner.png" alt="Aula de violino 3">
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="contact">
+    <h2>Fale com a Gente</h2>
+    <form id="formulario">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="tel" id="telefone" placeholder="Seu telefone ou WhatsApp" required>
+      <select id="nivel">
+        <option value="">Seu nível de experiência</option>
+        <option>Iniciante</option>
+        <option>Intermediário</option>
+        <option>Avançado</option>
+      </select>
+      <textarea id="mensagem" placeholder="Deixe uma mensagem (opcional)"></textarea>
+      <button type="submit">📲 Enviar via WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    &copy; 2025 Curso de Violino com Professor do Violino. Todos os direitos reservados.
+  </footer>
+
+  <!-- Script para WhatsApp -->
+  <script>
+    document.getElementById('formulario').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nome = document.getElementById('nome').value.trim();
+      const telefone = document.getElementById('telefone').value.trim();
+      const nivel = document.getElementById('nivel').value;
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+      let texto = `Olá! Quero saber mais sobre o curso de violino.%0A%0A`;
+      texto += `*Nome:* ${nome}%0A`;
+      texto += `*Telefone:* ${telefone}%0A`;
+      texto += `*Nível:* ${nivel}%0A`;
+      if (mensagem) {
+        texto += `*Mensagem:* ${mensagem}%0A`;
+      }
+
+      const numero = "5585992236021"; // substitua pelo seu número com DDI
+      const url = `https://api.whatsapp.com/send?phone=${numero}&text=${texto}`;
+
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>

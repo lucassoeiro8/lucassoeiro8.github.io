@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selecione o Layout</title>
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #6e4ca0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px 60px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      font-weight: 700;
+      font-size: 2.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 15px;
+      padding: 15px 35px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #6e4ca0;
+      background-color: #ffc107;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(255, 193, 7, 0.6);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #e6ac00;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Escolha o Layout para Visualizar</h1>
+    <a href="layout1.html" class="btn">Layout 1</a>
+    <a href="layout2.html" class="btn">Layout 2</a>
+    <a href="layout3.html" class="btn">Layout 3</a>
+  </div>
+</body>
+</html>
